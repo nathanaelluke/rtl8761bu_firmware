@@ -1,0 +1,51 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 80
+PenaltyBreakAssignment: 0
+
+AccessModifierOffset: -4
+IndentCaseLabels: true
+
+BreakBeforeBraces: Allman
+InsertBraces: true
+AllowShortFunctionsOnASingleLine: false
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortLambdasOnASingleLine: All
+AllowShortEnumsOnASingleLine: false
+SeparateDefinitionBlocks: Always
+BinPackArguments: false
+BinPackParameters: OnePerLine
+BinPackLongBracedList: false
+AllowAllArgumentsOnNextLine: false
+AllowAllParametersOfDeclarationOnNextLine: false
+PackConstructorInitializers: NextLine
+MaxEmptyLinesToKeep: 1
+
+PointerAlignment: Left
+ReferenceAlignment: Left
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+Cpp11BracedListStyle: Block
+SpaceBeforeCpp11BracedList: true
+SpaceInEmptyBraces: Always
+SortIncludes: true
+IncludeBlocks: Regroup
+IncludeIsMainRegex: "$^"
+IncludeCategories:
+  - Regex: '^"'
+    Priority: 1
+    CaseSensitive: true
+  - Regex: "^<"
+    Priority: 2
+
+AlignAfterOpenBracket: false
+BreakAfterOpenBracketFunction: true
+ContinuationIndentWidth: 4
+AlignOperands: DontAlign
+BreakBeforeBinaryOperators: None
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
